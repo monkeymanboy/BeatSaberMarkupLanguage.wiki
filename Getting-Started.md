@@ -26,4 +26,4 @@ The following will look like this in game
 
 TODO: IMAGE HERE
 
-To learn how to make this example more interactive and make use of that button go on to (Next Section)
+To learn how to make this example more interactive and make use of that button go on to [Interacting with your elements](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/Interacting-with-your-elements)
