@@ -1,0 +1,13 @@
+# Properties
+- text<br>Value: `VALUE`<br>Descrption: DESC
+- on-change<br>Value: `VALUE`<br>Descrption: DESC
+- value<br>Value: `VALUE`<br>Descrption: DESC
+- initial-value<br>Value: `VALUE`<br>Descrption: DESC
+- set-event<br>Value: `VALUE`<br>Descrption: DESC
+- get-event<br>Value: `VALUE`<br>Descrption: DESC
+- apply-on-change<br>Value: `VALUE`<br>Descrption: DESC
+- increment<br>Value: `VALUE`<br>Descrption: DESC
+- min<br>Value: `VALUE`<br>Descrption: DESC
+- max<br>Value: `VALUE`<br>Descrption: DESC
+- integer-only<br>Value: `VALUE`<br>Descrption: DESC
+- formatter<br>Value: `VALUE`<br>Descrption: DESC
