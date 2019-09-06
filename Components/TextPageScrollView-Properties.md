@@ -1,2 +1,2 @@
 # Properties
-- text<br>Value: `VALUE`<br>Descrption: DESC
+- text<br>Value: `string`

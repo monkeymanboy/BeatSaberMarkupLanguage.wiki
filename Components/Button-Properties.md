@@ -1,5 +1,5 @@
 # Properties
-- text<br>Value: `VALUE`<br>Descrption: DESC
-- glow-color<br>Value: `VALUE`<br>Descrption: DESC
-- on-click<br>Value: `VALUE`<br>Descrption: DESC
-- click-event<br>Value: `VALUE`<br>Descrption: DESC
+- text<br>Value: `string`<br>Descrption: Button Text
+- glow-color<br>Value: `html color string`<br>Descrption: Only supported by standard buttons and page-button
+- on-click<br>Value: `UIAction`<br>Descrption: Action will fire on click
+- click-event<br>Value: `event`<br>Descrption: Event will fire on click

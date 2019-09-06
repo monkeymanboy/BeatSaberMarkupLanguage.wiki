@@ -1,5 +1,56 @@
 # Properties
-- text<br>Value: `VALUE`<br>Descrption: DESC
-- font-size<br>Value: `VALUE`<br>Descrption: DESC
-- align<br>Value: `VALUE`<br>Descrption: DESC
-- overflow-mode<br>Value: `VALUE`<br>Descrption: DESC
+- text<br>Value: `string`
+- font-size<br>Value: `float`
+- align<br>Value: `TextAlignmentOptions`
+- overflow-mode<br>Value: `TextOverflowModes`
+- bold<br>Value: `bool`
+- italics<br>Value: `bool`
+- underlined<br>Value: `bool`
+- strikethrough<br>Value: `bool`
+
+# Text Alignment Options
+- TopLeft
+- Top
+- TopRight
+- TopJustified
+- TopFlush
+- TopGeoAligned
+- Left
+- Center
+- Right
+- Justified
+- Flush
+- CenterGeoAligned
+- BottomLeft
+- Bottom
+- BottomRight
+- BottomJustified
+- BottomFlush
+- BottomGeoAligned
+- BaselineLeft
+- Baseline
+- BaselineRight
+- BaselineJustified
+- BaselineFlush
+- BaselineGeoAligned
+- MidlineLeft
+- Midline
+- MidlineRight
+- MidlineJustified
+- MidlineFlush
+- MidlineGeoAligned
+- CaplineLeft
+- Capline
+- CaplineRight
+- CaplineJustified
+- CaplineFlush
+- CaplineGeoAligned
+
+# Text Overflow Modes
+- Overflow
+- Ellipsis
+- Masking
+- Truncate
+- ScrollRect
+- Page
+- Linked

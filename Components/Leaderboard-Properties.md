@@ -1,2 +1,2 @@
 # Properties
-- cell-size<br>Value: `VALUE`<br>Descrption: DESC
+- cell-size<br>Value: `float`<br>Descrption: Horizontal height of one leaderboard cell

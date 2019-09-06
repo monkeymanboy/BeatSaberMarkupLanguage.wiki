@@ -2,7 +2,7 @@
 - `page-button`
 - `pg-button`
 # Components
-- [NoTransitionsButton](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/Button-Properties)
+- [Button](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/Button-Properties)
 - [ContentSizeFitter](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/ContentSizeFitter-Properties)
 - [LayoutElement](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutElement-Properties)
 - [PageButton](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/PageButton-Properties)

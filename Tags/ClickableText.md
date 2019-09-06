@@ -3,4 +3,4 @@
 # Components
 - [ClickableText](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/ClickableText-Properties)
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
-- [ClickableText](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/TextMeshProUGUI-Properties)
+- [TextMeshProUGUI](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/TextMeshProUGUI-Properties)

@@ -1,6 +1,6 @@
 # Properties
-- text<br>Value: `VALUE`<br>Descrption: DESC
-- font-size<br>Value: `VALUE`<br>Descrption: DESC
-- align<br>Value: `VALUE`<br>Descrption: DESC
-- overflow-mode<br>Value: `VALUE`<br>Descrption: DESC
-- hover-hint<br>Value: `VALUE`<br>Descrption: DESC
+- text<br>Value: `string`
+- font-size<br>Value: `float`
+- align<br>Value: `TextAlignmentOptions`
+- overflow-mode<br>Value: `TextOverflowModes`
+- hover-hint<br>Value: `string`<br>Descrption: Hover Hint
